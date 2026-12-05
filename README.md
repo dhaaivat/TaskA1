@@ -1,6 +1,6 @@
 # A1 — Dataset triage
 
-The report is [REPORT.md](REPORT.md) and the rules are in [POLICY.md](POLICY.md). The code here is the evidence.
+The report is [REPORT.md](REPORT.md) and the rules are in [POLICY.md](POLICY.md).
 
 ## Run
 
