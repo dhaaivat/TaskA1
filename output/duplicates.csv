@@ -1,0 +1,47 @@
+image_id,dup_group,is_keeper,group_size,conflicting_folders
+Bathroom/5779.jpg,0,False,2,False
+Bathroom/6751.jpg,0,True,2,False
+Bathroom/6739.jpg,1,True,2,False
+Bathroom/7026_00033_mod.jpg,1,False,2,False
+Bedroom/3241.jpg,2,True,2,False
+Bedroom/3636.jpg,2,False,2,False
+Dining Room/5030.jpg,3,False,2,False
+Dining Room/5694.jpg,3,True,2,False
+Kitchen/3384.jpg,4,False,2,False
+Kitchen/5133.jpg,4,True,2,False
+Kitchen/3724.jpg,5,False,2,False
+Kitchen/5051.jpg,5,True,2,False
+Kitchen/8169.jpg,6,True,2,False
+Kitchen/9458.jpg,6,False,2,False
+Living Room/1373_00030_mod.jpg,7,False,2,False
+Living Room/3398.jpg,7,True,2,False
+Living Room/1570.jpg,8,True,2,False
+Living Room/9206.jpg,8,False,2,False
+Living Room/2141.jpg,9,False,2,False
+Living Room/747.jpg,9,True,2,False
+Living Room/2187.jpg,10,False,6,False
+Living Room/2565.jpg,10,False,6,False
+Living Room/4932.jpg,10,True,6,False
+Living Room/4954.jpg,10,False,6,False
+Living Room/7209.jpg,10,False,6,False
+Living Room/9035.jpg,10,False,6,False
+Living Room/2424.jpg,11,False,2,False
+Living Room/610.jpg,11,True,2,False
+Living Room/3172(1).jpg,12,False,2,False
+Living Room/3172.jpg,12,True,2,False
+Living Room/4027.jpg,13,False,2,False
+Living Room/5470.jpg,13,True,2,False
+Living Room/4543(1).jpg,14,False,2,False
+Living Room/4543.jpg,14,True,2,False
+Living Room/4790(1).jpg,15,False,2,False
+Living Room/4790.jpg,15,True,2,False
+Living Room/5315.jpg,16,True,2,False
+Living Room/9873.jpg,16,False,2,False
+Living Room/5652.jpg,17,True,2,False
+Living Room/9176.jpg,17,False,2,False
+Living Room/6322(1).jpg,18,False,2,False
+Living Room/6322.jpg,18,True,2,False
+Living Room/6926_00042_mod.jpg,19,True,2,False
+Living Room/9278.jpg,19,False,2,False
+Living Room/7036(1).jpg,20,False,2,False
+Living Room/7036.jpg,20,True,2,False
